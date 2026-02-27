@@ -485,6 +485,18 @@
       "Twitter": "https://x.com/LunaOnCardano"
    },
 
+   
+   {
+      "policyId": "1f3aec8bfe7ea4fe14c5f121e2a92e301afe414147860d557cac7e34",
+      "nameHex": "5553444378",
+      "title": "USDCx",
+      "project": "USDCx",
+      "img": "https://cdn.jsdelivr.net/gh/ADA-Markets/token-icons/icons/usdcx.png",
+      "decimals": 6,
+      "quantity": 0,
+      "Category": "Stablecoin"
+   },
+
       {
       "policyId": "0b3518ac0f78ced3de283dce6c997228cff2b07c283a16530efd700f",
       "nameHex": "434f5045",

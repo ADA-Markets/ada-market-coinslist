@@ -485,6 +485,17 @@
       "Category": "Stablecoin"
    },
 
+      {
+      "policyId": "9ff9a1b456f074e03be90631e1a5f9b6ed08eacabd0e7f95a11ffff1",
+      "nameHex": "0014df1041544c4153",
+      "title": "ATLAS",
+      "project": "ATLAS",
+      "img": "https://cdn.jsdelivr.net/gh/ADA-Markets/token-icons/icons/atlas.png",
+      "decimals": 6,
+      "quantity": 0,
+      "Twitter": "https://x.com/ATLAS_DEFI_"
+   },
+
 
 
       {

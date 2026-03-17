@@ -473,6 +473,31 @@
       "Twitter": "https://x.com/MidnightNtwrk"
    },
 
+
+   {
+      "policyId": "1f3aec8bfe7ea4fe14c5f121e2a92e301afe414147860d557cac7e34",
+      "nameHex": "5553444378",
+      "title": "USDCx",
+      "project": "USDCx",
+      "img": "https://cdn.jsdelivr.net/gh/ADA-Markets/token-icons/icons/usdcx.png",
+      "decimals": 6,
+      "quantity": 0,
+      "Category": "Stablecoin"
+   },
+
+      {
+      "policyId": "9ff9a1b456f074e03be90631e1a5f9b6ed08eacabd0e7f95a11ffff1",
+      "nameHex": "0014df1041544c4153",
+      "title": "ATLAS",
+      "project": "ATLAS",
+      "img": "https://cdn.jsdelivr.net/gh/ADA-Markets/token-icons/icons/atlas.png",
+      "decimals": 6,
+      "quantity": 0,
+      "Twitter": "https://x.com/ATLAS_DEFI_"
+   },
+
+
+
       {
       "policyId": "9248e3f6e7c365162a0a658fb5d8d389707a9e24f00c7bff8fb5ceae",
       "nameHex": "4c554e41",
@@ -483,18 +508,6 @@
       "quantity": 0,
       "Category": "Meme",
       "Twitter": "https://x.com/LunaOnCardano"
-   },
-
-   
-   {
-      "policyId": "1f3aec8bfe7ea4fe14c5f121e2a92e301afe414147860d557cac7e34",
-      "nameHex": "5553444378",
-      "title": "USDCx",
-      "project": "USDCx",
-      "img": "https://cdn.jsdelivr.net/gh/ADA-Markets/token-icons/icons/usdcx.png",
-      "decimals": 6,
-      "quantity": 0,
-      "Category": "Stablecoin"
    },
 
       {

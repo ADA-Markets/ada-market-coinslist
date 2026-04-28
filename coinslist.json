@@ -473,6 +473,18 @@
       "Twitter": "https://x.com/MidnightNtwrk"
    },
 
+   {
+      "policyId": "eb7a93ebc321647673490810f618b548d7c24aa64d30ae342dba7076",
+      "nameHex": "0014df10415343454e44",
+      "title": "ASCEND",
+      "project": "ASCEND",
+      "img": "https://cdn.jsdelivr.net/gh/ADA-Markets/token-icons/icons/ascend.png",
+      "decimals": 6,
+      "quantity": 0,
+      "Category": "Derivatives",
+      "Website": "https://ascend.market/",
+      "Twitter": "https://x.com/AscendPerps"
+   },
 
    {
       "policyId": "1f3aec8bfe7ea4fe14c5f121e2a92e301afe414147860d557cac7e34",

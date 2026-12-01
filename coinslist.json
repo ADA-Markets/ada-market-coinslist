@@ -3711,5 +3711,25 @@
       "img": "https://public.liqwid.finance/v5/assets/USDM.svg",
       "decimals": 6,
       "quantity": 0
+   },
+   {
+      "policyId": "7d9e4a0ee1a3f5d5ff8159ea91a83310cf2795ee7a87170c7aea05ae",
+      "nameHex": "55534472",
+      "title": "USDr",
+      "project": "RealFi USDr",
+      "img": "https://cdn.jsdelivr.net/gh/ADA-Markets/token-icons/icons/usdr.png",
+      "decimals": 6,
+      "quantity": 0,
+      "Category": "Stablecoin"
+   },
+   {
+      "policyId": "7d9e4a0ee1a3f5d5ff8159ea91a83310cf2795ee7a87170c7aea05ae",
+      "nameHex": "7355534472",
+      "title": "sUSDr",
+      "project": "RealFi Staked USDr",
+      "img": "https://cdn.jsdelivr.net/gh/ADA-Markets/token-icons/icons/susdr.png",
+      "decimals": 6,
+      "quantity": 0,
+      "Category": "Yield"
    }
 ]
